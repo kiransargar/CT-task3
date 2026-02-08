@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f8;
+}
+
+header {
+  background: #1e88e5;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+}
+
+#editor {
+  background: white;
+  min-height: 400px;
+  padding: 15px;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+  line-height: 1.6;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#editor:focus {
+  border: 2px solid #1e88e5;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #eee;
+}
+
+#status {
+  font-size: 14px;
+  color: green;
+}
